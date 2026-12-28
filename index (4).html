@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14071f">
+<title>دكان — كل برامجي</title>
+<meta name="description" content="دكان — كل ألعاب وبرامج علي في مكان واحد.">
+<link rel="icon" type="image/png" href="icons/dakkan.png">
+<style>
+  :root{
+    --bg:#14071f; --bg2:#1d0a2e; --card:#24113c; --card-line:#3a1f5c;
+    --gold:#f6c445; --gold-2:#e0a92c; --text:#f4ecff; --muted:#b9a7d4;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:radial-gradient(120% 60% at 50% 0%, #2a1146 0%, var(--bg) 55%, #0d0415 100%);
+    color:var(--text); font-family:"Segoe UI","Noto Kufi Arabic",system-ui,-apple-system,"Tahoma",sans-serif;
+    -webkit-text-size-adjust:100%; line-height:1.6;
+    padding:0 0 calc(28px + env(safe-area-inset-bottom));
+  }
+  header{padding:calc(28px + env(safe-area-inset-top)) 18px 18px; text-align:center}
+  .logo{
+    width:64px;height:64px;border-radius:20px;display:block;margin:0 auto 14px;
+    box-shadow:0 10px 30px rgba(0,0,0,.45); border:1px solid var(--card-line);
+  }
+  h1{font-size:26px;margin:0 0 6px;letter-spacing:.2px}
+  h1 span{color:var(--gold)}
+  .sub{margin:0;color:var(--muted);font-size:15px}
+  .count{margin:14px auto 0;display:inline-block;font-size:13px;color:var(--gold);
+    border:1px solid rgba(246,196,69,.35);background:rgba(246,196,69,.08);padding:5px 14px;border-radius:999px}
+  main{padding:8px 14px 0;max-width:760px;margin:0 auto}
+  .card{
+    display:grid;grid-template-columns:72px 1fr;grid-template-areas:"icon body" "btn btn";
+    gap:12px 14px;align-items:center;
+    background:linear-gradient(180deg,var(--card) 0%, #1e0d33 100%);
+    border:1px solid var(--card-line);border-radius:18px;padding:14px;margin:12px 0;
+    box-shadow:0 8px 22px rgba(0,0,0,.28);
+  }
+  .icon{grid-area:icon;width:72px;height:72px;border-radius:16px;object-fit:cover;
+    border:1px solid rgba(246,196,69,.25);background:#180a28}
+  .body{grid-area:body;min-width:0}
+  .body h2{font-size:17px;margin:0 0 3px}
+  .body p{margin:0 0 7px;color:var(--muted);font-size:13.5px}
+  .meta{font-size:12px;color:#8f7cab;display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+  .badge{color:var(--gold);border:1px solid rgba(246,196,69,.3);border-radius:6px;padding:1px 7px;font-size:11px}
+  .dot{opacity:.5}
+  .btn{
+    grid-area:btn;display:block;text-align:center;text-decoration:none;font-weight:700;font-size:16px;
+    color:#241203;background:linear-gradient(180deg,var(--gold) 0%, var(--gold-2) 100%);
+    padding:13px;border-radius:13px;box-shadow:0 6px 16px rgba(246,196,69,.18);
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn.soon{
+    background:transparent;color:#9d8dbb;font-weight:600;cursor:default;pointer-events:none;
+    box-shadow:inset 0 0 0 1px rgba(185,167,212,.35);
+  }
+  main h2.section{font-size:15px;color:var(--gold);margin:20px 4px 2px;display:flex;align-items:center;gap:10px}
+  main h2.section::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--card-line),transparent)}
+  footer{max-width:760px;margin:26px auto 0;padding:0 18px;text-align:center;color:#8f7cab;font-size:12.5px}
+  footer .line{height:1px;background:linear-gradient(90deg,transparent,var(--card-line),transparent);margin:0 0 14px}
+  @media (min-width:620px){
+    .card{grid-template-columns:80px 1fr auto;grid-template-areas:"icon body btn";align-items:center}
+    .icon{width:80px;height:80px}
+    .btn{padding:12px 26px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="icons/dakkan.png" alt="دكان">
+  <h1>دكان</h1>
+  <p class="sub">كل برامجي وألعابي في مكان واحد</p>
+  <div class="count">13 تطبيق</div>
+</header>
+<main>
+  <h2 class="section">ألعاب</h2>
+<article class="card">
+        <img class="icon" src="icons/quiz.png" alt="أسئلة وأجوبة" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>أسئلة وأجوبة</h2>
+          <p>أسئلة عربي وإنجليزي، كوينز، وكود تلعب بيه مع صاحبك.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>47.2 ميجا</span><span class="dot">•</span><span>v126</span></div>
+        </div>
+        <a class="btn" href="https://games.arraf-aktr.workers.dev/dl/quiz">تحميل</a>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/tug.png" alt="شد الحبل" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>شد الحبل</h2>
+          <p>نفس الأسئلة بس أسرع: كل إجابة صح بتشد الحبل ناحيتك.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>7.6 ميجا</span><span class="dot">•</span><span>v4</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/memory.png" alt="لعبة الذاكرة" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>لعبة الذاكرة</h2>
+          <p>اقلب الكروت ولاقي كل الأزواج.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/photo.png" alt="خمّن الصورة" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>خمّن الصورة</h2>
+          <p>صورة مقرّبة قوي… خمّن هي إيه.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/whoami.png" alt="مين أنا" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>مين أنا</h2>
+          <p>تلميحات عن شخصية مشهورة… خمّن مين.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/riddles.png" alt="الألغاز" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>الألغاز</h2>
+          <p>ألغاز كلامية وإجابة باختيار من متعدد.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.3 ميجا</span><span class="dot">•</span><span>v6</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/family.png" alt="تحدي العيلة" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>تحدي العيلة</h2>
+          <p>فريقين على موبايل واحد، أسئلة واللي يجاوب أسرع يكسب.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/math.png" alt="الأرقام والحساب" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>الأرقام والحساب</h2>
+          <p>٦٠ ثانية، حل أكبر عدد من عمليات الجمع والطرح والضرب.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>6.9 ميجا</span><span class="dot">•</span><span>v3</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/flags.png" alt="الأعلام والخرايط" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>الأعلام والخرايط</h2>
+          <p>بيطلعلك علم… اختار اسم من أربع اختيارات.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>7.2 ميجا</span><span class="dot">•</span><span>v4</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/words.png" alt="لعبة الكلمات" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>لعبة الكلمات</h2>
+          <p>شوف الصورة وكوّن اسمها من الحروف قبل ما الوقت يخلص.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>9.8 ميجا</span><span class="dot">•</span><span>v4</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/sound.png" alt="خمّن الصوت" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>خمّن الصوت</h2>
+          <p>اسمع صوت الحيوان واختار اسمه.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>6.9 ميجا</span><span class="dot">•</span><span>v4</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/quiz-pc.png" alt="أسئلة وأجوبة — كمبيوتر" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>أسئلة وأجوبة — كمبيوتر</h2>
+          <p>نفس اللعبة على ويندوز، للي بيحب يلعب على الكمبيوتر.</p>
+          <div class="meta"><span class="badge">كمبيوتر</span><span class="dot">•</span><span>48.5 ميجا</span><span class="dot">•</span><span>v80</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+  <h2 class="section">برامج</h2>
+<article class="card">
+        <img class="icon" src="icons/phone-doctor.png" alt="دكتور فون" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>دكتور فون</h2>
+          <p>برنامج الكمبيوتر لنقل الملفات بين الموبايل والكمبيوتر.</p>
+          <div class="meta"><span class="badge">كمبيوتر</span><span class="dot">•</span><span>39.2 ميجا</span><span class="dot">•</span><span>v1</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الصيانة</span>
+      </article>
+</main>
+<footer>
+  <div class="line"></div>
+  باقي التطبيقات تحت الصيانة — هترجع هنا واحدة واحدة أول ما تخلص.
+</footer>
+</body>
+</html>
