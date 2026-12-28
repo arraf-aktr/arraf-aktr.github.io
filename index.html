@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#14071f">
 <title>متجر علي — كل برامجي</title>
-<meta name="description" content="كل تطبيقات وألعاب علي في مكان واحد — تحميل مباشر مجاني.">
+<meta name="description" content="كل تطبيقات وألعاب علي في مكان واحد.">
 <link rel="icon" href="icons/quiz.png">
 <style>
   :root{
@@ -52,6 +52,10 @@
     padding:13px;border-radius:13px;box-shadow:0 6px 16px rgba(246,196,69,.18);
   }
   .btn:active{transform:translateY(1px)}
+  .btn.soon{
+    background:transparent;color:#9d8dbb;font-weight:600;cursor:default;pointer-events:none;
+    box-shadow:inset 0 0 0 1px rgba(185,167,212,.35);
+  }
   footer{max-width:760px;margin:26px auto 0;padding:0 18px;text-align:center;color:#8f7cab;font-size:12.5px}
   footer .line{height:1px;background:linear-gradient(90deg,transparent,var(--card-line),transparent);margin:0 0 14px}
   @media (min-width:620px){
@@ -65,7 +69,7 @@
 <header>
   <img class="logo" src="icons/quiz.png" alt="متجر علي">
   <h1>متجر <span>علي</span></h1>
-  <p class="sub">كل برامجي وألعابي في مكان واحد — تحميل مباشر ومجاني</p>
+  <p class="sub">كل برامجي وألعابي في مكان واحد</p>
   <div class="count">13 برنامج</div>
 </header>
 <main>
@@ -85,7 +89,7 @@
           <p>نفس الأسئلة بس أسرع: كل إجابة صح بتشد الحبل ناحيتك.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>7.6 ميجا</span><span class="dot">•</span><span>v4</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/tug-game/releases/download/v4/tug-v4.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/memory.png" alt="لعبة الذاكرة" width="72" height="72" loading="lazy">
@@ -94,7 +98,7 @@
           <p>اقلب الكروت ولاقي كل الأزواج.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/memory-game/releases/download/v5/memory-v5.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/photo.png" alt="خمّن الصورة" width="72" height="72" loading="lazy">
@@ -103,7 +107,7 @@
           <p>صورة مقرّبة قوي… خمّن هي إيه.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/photo-game/releases/download/v5/photo-v5.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/whoami.png" alt="مين أنا" width="72" height="72" loading="lazy">
@@ -112,7 +116,7 @@
           <p>تلميحات عن شخصية مشهورة… خمّن مين.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/whoami-game/releases/download/v5/whoami-v5.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/family.png" alt="تحدي العيلة" width="72" height="72" loading="lazy">
@@ -121,7 +125,7 @@
           <p>فريقين على موبايل واحد، أسئلة واللي يجاوب أسرع يكسب.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/family-game/releases/download/v5/family-v5.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/math.png" alt="الأرقام والحساب" width="72" height="72" loading="lazy">
@@ -130,7 +134,7 @@
           <p>٦٠ ثانية، حل أكبر عدد من عمليات الجمع والطرح والضرب.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>6.9 ميجا</span><span class="dot">•</span><span>v3</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/math-game/releases/download/v3/math-v3.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/flags.png" alt="الأعلام والخرايط" width="72" height="72" loading="lazy">
@@ -139,7 +143,7 @@
           <p>بيطلعلك علم… اختار اسم من أربع اختيارات.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>7.2 ميجا</span><span class="dot">•</span><span>v4</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/flags-game/releases/download/v4/flags-v4.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/words.png" alt="لعبة الكلمات" width="72" height="72" loading="lazy">
@@ -148,7 +152,7 @@
           <p>شوف الصورة وكوّن اسمها من الحروف قبل ما الوقت يخلص.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>9.8 ميجا</span><span class="dot">•</span><span>v4</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/words-game/releases/download/v4/words-v4.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/sound.png" alt="خمّن الصوت" width="72" height="72" loading="lazy">
@@ -157,7 +161,7 @@
           <p>اسمع صوت الحيوان واختار اسمه.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>6.9 ميجا</span><span class="dot">•</span><span>v4</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/sound-game/releases/download/v4/sound-v4.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/riddles.png" alt="الألغاز" width="72" height="72" loading="lazy">
@@ -166,7 +170,7 @@
           <p>ألغاز كلامية وإجابة باختيار من متعدد.</p>
           <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.3 ميجا</span><span class="dot">•</span><span>v6</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/riddle-game/releases/download/v6/riddles-v6.apk" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/quiz-pc.png" alt="أسئلة وأجوبة — كمبيوتر" width="72" height="72" loading="lazy">
@@ -175,7 +179,7 @@
           <p>نفس اللعبة على ويندوز، للي بيحب يلعب على الكمبيوتر.</p>
           <div class="meta"><span class="badge">كمبيوتر</span><span class="dot">•</span><span>48.5 ميجا</span><span class="dot">•</span><span>v80</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/quiz-game/releases/download/v80/QuizGame-PC.zip" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
       <article class="card">
         <img class="icon" src="icons/phone-doctor.png" alt="دكتور فون" width="72" height="72" loading="lazy">
@@ -184,12 +188,12 @@
           <p>برنامج الكمبيوتر لنقل الملفات بين الموبايل والكمبيوتر.</p>
           <div class="meta"><span class="badge">كمبيوتر</span><span class="dot">•</span><span>39.2 ميجا</span><span class="dot">•</span><span>v1</span></div>
         </div>
-        <a class="btn" href="https://github.com/arraf-aktr/quiz-game/releases/download/v80/PhoneDoctor-v1.zip" rel="noopener">تحميل</a>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
 </main>
 <footer>
   <div class="line"></div>
-  كل التطبيقات مجانية. اضغط «تحميل» وهينزل على طول. أول ما تفتح الملف، الأندرويد ممكن يسألك تسمح بالتنزيل من مصدر غير معروف — اسمح وخلاص.
+  أسئلة وأجوبة بس اللي جاهزة للتحميل دلوقتي. باقي التطبيقات تحت الإنشاء — هتنزل هنا واحدة واحدة أول ما تخلص تجربتها. وأول ما تفتح الملف، الأندرويد ممكن يسألك تسمح بالتنزيل من مصدر غير معروف — اسمح وخلاص.
 </footer>
 </body>
 </html>
