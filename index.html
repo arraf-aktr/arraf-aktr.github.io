@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#14071f">
-<title>متجر علي — كل برامجي</title>
-<meta name="description" content="كل تطبيقات وألعاب علي في مكان واحد.">
+<title>دكان — كل برامجي</title>
+<meta name="description" content="دكان — كل ألعاب وبرامج علي في مكان واحد.">
 <link rel="icon" href="icons/quiz.png">
 <style>
   :root{
@@ -56,6 +56,8 @@
     background:transparent;color:#9d8dbb;font-weight:600;cursor:default;pointer-events:none;
     box-shadow:inset 0 0 0 1px rgba(185,167,212,.35);
   }
+  main h2.section{font-size:15px;color:var(--gold);margin:20px 4px 2px;display:flex;align-items:center;gap:10px}
+  main h2.section::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--card-line),transparent)}
   footer{max-width:760px;margin:26px auto 0;padding:0 18px;text-align:center;color:#8f7cab;font-size:12.5px}
   footer .line{height:1px;background:linear-gradient(90deg,transparent,var(--card-line),transparent);margin:0 0 14px}
   @media (min-width:620px){
@@ -67,13 +69,14 @@
 </head>
 <body>
 <header>
-  <img class="logo" src="icons/quiz.png" alt="متجر علي">
-  <h1>متجر <span>علي</span></h1>
+  <img class="logo" src="icons/quiz.png" alt="دكان">
+  <h1>دكان</h1>
   <p class="sub">كل برامجي وألعابي في مكان واحد</p>
-  <div class="count">13 برنامج</div>
+  <div class="count">13 تطبيق</div>
 </header>
 <main>
-      <article class="card">
+  <h2 class="section">ألعاب</h2>
+<article class="card">
         <img class="icon" src="icons/quiz.png" alt="أسئلة وأجوبة" width="72" height="72" loading="lazy">
         <div class="body">
           <h2>أسئلة وأجوبة</h2>
@@ -82,7 +85,7 @@
         </div>
         <a class="btn" href="https://github.com/arraf-aktr/quiz-game/releases/download/v111/quiz-v111.apk" rel="noopener">تحميل</a>
       </article>
-      <article class="card">
+<article class="card">
         <img class="icon" src="icons/tug.png" alt="شد الحبل" width="72" height="72" loading="lazy">
         <div class="body">
           <h2>شد الحبل</h2>
@@ -91,7 +94,7 @@
         </div>
         <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
-      <article class="card">
+<article class="card">
         <img class="icon" src="icons/memory.png" alt="لعبة الذاكرة" width="72" height="72" loading="lazy">
         <div class="body">
           <h2>لعبة الذاكرة</h2>
@@ -100,7 +103,7 @@
         </div>
         <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
-      <article class="card">
+<article class="card">
         <img class="icon" src="icons/photo.png" alt="خمّن الصورة" width="72" height="72" loading="lazy">
         <div class="body">
           <h2>خمّن الصورة</h2>
@@ -109,7 +112,7 @@
         </div>
         <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
-      <article class="card">
+<article class="card">
         <img class="icon" src="icons/whoami.png" alt="مين أنا" width="72" height="72" loading="lazy">
         <div class="body">
           <h2>مين أنا</h2>
@@ -118,52 +121,7 @@
         </div>
         <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
-      <article class="card">
-        <img class="icon" src="icons/family.png" alt="تحدي العيلة" width="72" height="72" loading="lazy">
-        <div class="body">
-          <h2>تحدي العيلة</h2>
-          <p>فريقين على موبايل واحد، أسئلة واللي يجاوب أسرع يكسب.</p>
-          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
-        </div>
-        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
-      </article>
-      <article class="card">
-        <img class="icon" src="icons/math.png" alt="الأرقام والحساب" width="72" height="72" loading="lazy">
-        <div class="body">
-          <h2>الأرقام والحساب</h2>
-          <p>٦٠ ثانية، حل أكبر عدد من عمليات الجمع والطرح والضرب.</p>
-          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>6.9 ميجا</span><span class="dot">•</span><span>v3</span></div>
-        </div>
-        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
-      </article>
-      <article class="card">
-        <img class="icon" src="icons/flags.png" alt="الأعلام والخرايط" width="72" height="72" loading="lazy">
-        <div class="body">
-          <h2>الأعلام والخرايط</h2>
-          <p>بيطلعلك علم… اختار اسم من أربع اختيارات.</p>
-          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>7.2 ميجا</span><span class="dot">•</span><span>v4</span></div>
-        </div>
-        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
-      </article>
-      <article class="card">
-        <img class="icon" src="icons/words.png" alt="لعبة الكلمات" width="72" height="72" loading="lazy">
-        <div class="body">
-          <h2>لعبة الكلمات</h2>
-          <p>شوف الصورة وكوّن اسمها من الحروف قبل ما الوقت يخلص.</p>
-          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>9.8 ميجا</span><span class="dot">•</span><span>v4</span></div>
-        </div>
-        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
-      </article>
-      <article class="card">
-        <img class="icon" src="icons/sound.png" alt="خمّن الصوت" width="72" height="72" loading="lazy">
-        <div class="body">
-          <h2>خمّن الصوت</h2>
-          <p>اسمع صوت الحيوان واختار اسمه.</p>
-          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>6.9 ميجا</span><span class="dot">•</span><span>v4</span></div>
-        </div>
-        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
-      </article>
-      <article class="card">
+<article class="card">
         <img class="icon" src="icons/riddles.png" alt="الألغاز" width="72" height="72" loading="lazy">
         <div class="body">
           <h2>الألغاز</h2>
@@ -172,7 +130,52 @@
         </div>
         <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
-      <article class="card">
+<article class="card">
+        <img class="icon" src="icons/family.png" alt="تحدي العيلة" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>تحدي العيلة</h2>
+          <p>فريقين على موبايل واحد، أسئلة واللي يجاوب أسرع يكسب.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>0.5 ميجا</span><span class="dot">•</span><span>v5</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/math.png" alt="الأرقام والحساب" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>الأرقام والحساب</h2>
+          <p>٦٠ ثانية، حل أكبر عدد من عمليات الجمع والطرح والضرب.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>6.9 ميجا</span><span class="dot">•</span><span>v3</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/flags.png" alt="الأعلام والخرايط" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>الأعلام والخرايط</h2>
+          <p>بيطلعلك علم… اختار اسم من أربع اختيارات.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>7.2 ميجا</span><span class="dot">•</span><span>v4</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/words.png" alt="لعبة الكلمات" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>لعبة الكلمات</h2>
+          <p>شوف الصورة وكوّن اسمها من الحروف قبل ما الوقت يخلص.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>9.8 ميجا</span><span class="dot">•</span><span>v4</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
+      </article>
+<article class="card">
+        <img class="icon" src="icons/sound.png" alt="خمّن الصوت" width="72" height="72" loading="lazy">
+        <div class="body">
+          <h2>خمّن الصوت</h2>
+          <p>اسمع صوت الحيوان واختار اسمه.</p>
+          <div class="meta"><span class="badge">أندرويد</span><span class="dot">•</span><span>6.9 ميجا</span><span class="dot">•</span><span>v4</span></div>
+        </div>
+        <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
+      </article>
+<article class="card">
         <img class="icon" src="icons/quiz-pc.png" alt="أسئلة وأجوبة — كمبيوتر" width="72" height="72" loading="lazy">
         <div class="body">
           <h2>أسئلة وأجوبة — كمبيوتر</h2>
@@ -181,7 +184,8 @@
         </div>
         <span class="btn soon" aria-disabled="true">تحت الإنشاء</span>
       </article>
-      <article class="card">
+  <h2 class="section">برامج</h2>
+<article class="card">
         <img class="icon" src="icons/phone-doctor.png" alt="دكتور فون" width="72" height="72" loading="lazy">
         <div class="body">
           <h2>دكتور فون</h2>
